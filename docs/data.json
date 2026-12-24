@@ -1,174 +1,92 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "items": {
-  "음악": [
-   {
-    "title": "[공연소식] 국립심포니, 오페라·발레 음악으로 내년 무대 연다 - 연합뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wQUlWanhZMGtFMm1FT3I2N2RWbmtPeEZVd3pNQklEYTViMXBfUUo3WmVJdlA1Wl85bDFQT1FYYUl3ODNvdnRJMTRTVEJGUE5idGtUX0tPTDloTWPSAWBBVV95cUxNSWNNSnJfQ3JXell0X1VvczFRNUJldEJvVGtwU3ZoTHNsdkw3dFhFTWJ1U2o0Vk56Q0Y1YjRLZndNQ1hNbTlVZmowTW1vT3ZfdUFPbm9JcWxoUVpCenJhNkI?oc=5",
-    "source": "연합뉴스"
-   },
-   {
-    "title": "애니·게임 IP, 클래식 공연 흥행작으로…내년 中 '명일방주'·日 '진격의 거인' 무대 - 파이낸셜뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sUlY2NE1WeTlIQ0YxSUl3ckRxTUI4dWF2UlF0MFJtWERWaFVDZzVhekpxaVNIY0ZMendFMDM1bGpvdWdYRDFXMjJnOUdZbEZxY0otdDAxcGVpdw?oc=5",
-    "source": "파이낸셜뉴스"
-   },
-   {
-    "title": "어반자카파, 크리스마스 콘서트 전 회차 매진…조현아 “마음 다해 따뜻한 무대 선물” - 데일리안",
-    "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNZkhEMXZaejRfalBhaVlwaktxR1FQelpfTmQ0QVh3RkJnV1hBNElJQUJXR0VzVnlFS2RweTlNNFJCV1NKclVrMkMxb0ZqNm51VVVzdzhLd1ZDUHZLNjRDZEpDMHRTYWtlNkZKVWpvR0NjUlJZZ21XaVU1X0MwWHdraktIZ2J3ZThZQ3ZNT0JaWEhoZGN0TGlHbUJpb2JGNVFtUklLTS1fUG5KcXh6QUlYZ01YdTNFaUhZSTFXT3liUnlZcS1KNXczekxFS3RYY0h1RVZiZHA5WExINkdjbWctRG5OdlM1dTJ1ZExVUEhpOFBfNm8yUzNfb2RBcE5DV0pfcnh0azRsSkczMEQ3M19EZmJtMmhYejFBUzA0ejdZSXc5aTQ?oc=5",
-    "source": "데일리안"
-   },
-   {
-    "title": "울산 크리스마스 공연…황수미·이동규 클래식 콘서트 - 울산매일 - 울산최초, 최고의 조간신문",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MWUpjVEI1c3gxRy03Tl9KOWxvcGxfeXBKTWt3VFozdDRuNC1GZVdPYnQxSXBmbTZOc0luNzJZT1lMSkJLUnhsWFZnLUZDdjZvNDR3Zi1KYzVBWnNBb09BM01TWENRTE82VGfSAW5BVV95cUxNc3JzdEhZVVpqMGM0SnJvT203VmgwWVRKT2NGQTg0bDJoR3BJOTd2QkFrR0tTSlVlaXJiSHRzb25SVUFfMWtBMThFY0pXc3RxaG9PTDVLajVka0VhWnFSNGw2OEh0enFLdVZTdDYtQQ?oc=5",
-    "source": "울산매일 - 울산최초, 최고의 조간신문"
-   },
-   {
-    "title": "파리 제니스에서 공연하는 존 서밋: 유럽 투어를 위한 새로운 무대 연출 - Sortir à Paris",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWXZmSlpqTGszX0t2RWlkZmdkTklsOUQwRjY0S18tU25wMzJpcWUxbHFYTTd2dWt6QUR4anVSb0JPaFlsc2cxc0ZvQkN0UGUxa3F0MGxEdnlYdWpBR2JRclE1amMydTFsb3RPUDVxSUVEYVBUQUMwTFRNdWRkd0VWYTNnSVpERHFRNW02UTN0RFhPN0VSRXR2SGRqbWEwOWMwRkhjaDktN1ExZ254eHh3TXh2V0xaNWtleFQzRGFqODlIX3lxWElHVEdVc2ZLTXQybFpQN3VGeng1c0VMWUtvTVF3?oc=5",
-    "source": "Sortir à Paris"
-   },
-   {
-    "title": "구리시자원봉사센터, 자원봉사자를 위한 ‘빅 크리스마스 콘서트’ 개최 - 일간투데이",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UdHpOa19nNVdCMnVGUWZWWjhtMFBGeXNBRTN4YkM5YXU3MDlMYzlLeEEtS2R6RFhNS3M3aVNWNHAxb0NVdnVXYVJBSGNBaFZwOEtFalpGdk4zOEs2RDd0endQMlRpc29FY3JZ?oc=5",
-    "source": "일간투데이"
-   },
-   {
-    "title": "국립심포니오케스트라, 2027 시즌 오프닝 콘서트 1월 20일 개최 - 와우투데이",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nMGdkMTlRaExvYWluaVk4T0E5VFVDM01JTlFLWldoZFhBTGhSNUxLZVRyaGVGUldqbmdoUzZXZ0VEaFZYQ0F2ZENTZ2t1cldUM1JtcWJn?oc=5",
-    "source": "와우투데이"
-   },
-   {
-    "title": "국군대전병원 환우장병 위한 힐링 콘서트 개최 - 뉴스1",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9RcWpPZ2tSTk1XQjM2bWU0MHU0WDJNeWNIZFdpdkdNd3VkN0JtUXQ0WEFJd1g3dTY0Yk0tZ1dpNWlKQ0NDTDVIOWk3dlZwU3ZRZnBhMUkyZW56eEhiUmtYMg?oc=5",
-    "source": "뉴스1"
-   }
-  ],
+  "음악": [],
   "미술·전시": [
    {
-    "title": "권영우·박서보의 한지 작업 한자리…겸재정선미술관 내년 전시 공개 - 서울문화투데이",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZcXpaMG9xTFVQcWVrRDJac2thUVh4ZFZ4ZDV5NUQtaU9KWG50aWlvamdDSUh6MW5pQVcxMDkwdmEtTFlYeFFpakhLdFhxQVE0bkxRZF91UHBDM2xGN0JRVUh3dE1lMGJPR2dV?oc=5",
-    "source": "서울문화투데이"
+    "title": "제15회 서울아트쇼 코엑스 개막…150여 갤러리·'한국미술의 오리지널리티' - 톱뉴스",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tUnROYjBzNDY5TWVDNjhNcXJzYXNXc1cxZEZqcmJ0MjNSUEVrbUM2bk1xNDNZY1JQV0l3cXQwanpaUV9WamlCMHFsMkllQXBzcXB0WWpWbEZYb3VONTItMjlpcHdTRTNVWnpQaXRlVQ?oc=5",
+    "source": "톱뉴스"
    },
    {
-    "title": "RM이 고른 작품들은 샌프란시스코에서 어떻게 전시되고 있을까 - 하퍼스 바자 코리아",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MZHNIV2JhaEt0ZldqTDl0cGRIWmgxOW9VLTVOVE15clBUTEwtYmUwcmZJcEtQWDVRQnhnZ2V1VlplVDc4MFpKdVcwZE5kTVpxQVowMldFU3RmYTA?oc=5",
-    "source": "하퍼스 바자 코리아"
+    "title": "목포 MC아트센터, 2027년 신년 기획전시로 김진 작가 초대전 개최...시간과 기억의 형상으로 - 한국미술신문",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1nWVVMWk53S1N5S2ROX0cyeTFUSnJBVWRlb0lSay1TUzh4cXh6N05LZy1VTzB3cDRwT0NwTVFrbERTS0l3MjJfUWdheDI1MndOVmhJQw?oc=5",
+    "source": "한국미술신문"
    },
    {
-    "title": "천안신방도서관, ‘2027 한뼘미술관’ 전시 운영 - 충남일보",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SZVRXd1ppY2FlRk5rUk9vdG01LWo4Q0NUcHctSE1DUVF2MVNnaDdndldEY20ydURNVFJ5RUhGazU4UF9YdkJudURncVg2ZWNSZkhBZkJlb3RaUkFvSldkcGVCYVVuVzJWcUNZRVJTdjV3Yms?oc=5",
-    "source": "충남일보"
+    "title": "2026년 한해 전국 116개 처의 전시공간 문열어... 김달진미술연구소 분석 - 인디포커스",
+    "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1McUtwVllFaEdJUkN1MDNaMzdRT2R2ckdSX0Z2YnFGS3JVVTNSUG1ueVBheU5NYmxpREdWV1hyV0xvMkk?oc=5",
+    "source": "인디포커스"
    },
    {
-    "title": "간송미술관 지키던 석사자상, 中국가박물관서 첫 일반 공개 - 연합뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13d0NDQWxPVFRKQkJRbXVab204N3JGdVBzT2h2VUN3RWdRZm02Y0F5NzhUazNabXp1Y2IxX1NMcTNIZFJmVnVFa093UlpuM0ZzZ3o0QzJ5NUpjT2fSAWBBVV95cUxQU0cybFFXYmFJSS1TLU5jZGlHMGNxbVN4Z2N6ZGFmdzNzMnptbjBQN2lBbTkwTllFYlNRek1Bam5ZdVc1cGtnUGxVZ2NTbTJxUFRpVDliczNUNXFLaHhwTWM?oc=5",
-    "source": "연합뉴스"
+    "title": "구름작가 김리원, ‘2026 서울아트쇼’ 참가… ‘화몽(花夢) 시리즈’ 신작 선보여 - 코리아아트뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NdUJmZjJjREdxamNuaGdfY0llcUNrQmhpNl9BU1VmR3VPQWFySFJoWnBsRV9uMzAzUTg1ZHdrcGFwUGppbG1nMGRiVmQ0eDg?oc=5",
+    "source": "코리아아트뉴스"
    },
    {
-    "title": "국립현대미술관 ‘파리의 이방인’에 전시 중인 나라지식정보 심은록 감독의 AI 영상 4편 호평 - 뉴스아이이에스",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnNTM0STl3T2ViSWFCXzAwNFRrMURyUHI2cERqX2ZVTkcxUkE4dVgwdHpOSlZidnVlaEJzSk5mc2tOUDhBZ285QTBLNk15anRrRGNaTE9ObE1zb3EydVlYa1VlS0prVm5udnVkQ2RR0gFyQVVfeXFMTzlObU14aGxQY21oMzY1NnN6ZWRncXd2Y3RMUkQ0cVU3VUxqSll4b0VRLU1xNGtPcTNMd3FjMTVJRUNvQWZhLXJDcHlzdXR1M0s2dWM5VEZLaTg5VTI0Tnl0WWRYVTV3bnFzOWRUQUFmOWpB?oc=5",
-    "source": "뉴스아이이에스"
+    "title": "현대 민화 작가 양지애 ‘2026 서울아트쇼’ 특별전 출품...‘호피도’ ‘까치 호랑이’ 전시 - 데일리한국",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LZjg0RlpVNl91cUpWSlp2Qnlsb1Jkbm5XakV6OUJ0ektRZEdiLTQ0ak5vdWlZRVhRSGhuaXBxZXJQQ21lX285OEVGdHFzUUZKQTFPZ25wdE5YOElkQTU3QmlTZ3ZoSmZYdnQzUGc2c9IBc0FVX3lxTFBOZnZ6Yl8tY1plQjg2T1g2cGQ4dk5KVnA2RzE2ZHNCOUh3Y1lQVVRkN1c1UG5RNHJyX3VCR0ZyX2RoSThMVnRabU1lUDJiNVd0SlphV29KTVpBM29UR1FKYlNvY2lzNFBxSk1MeHdyc2ZWdnc?oc=5",
+    "source": "데일리한국"
    },
    {
-    "title": "[Art in Roma ⑥] 현대미술 대표 작가 35명의 전시 '손나벤드와 현대 미술의 붐' - https://www.d-art.co.kr/",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMUnFzdExsVmJXWTdPX0dvdjVvSE0tb2Z1Z3FqWkVHNkp4eDUwVEFQVF9BbVpEN0Z1MEZmcXd1M3pGLVZoWF9RYlFmTW80NFNNdjQwbGY2b1l6VnRLajM4U0hMOVR3bXc?oc=5",
-    "source": "https://www.d-art.co.kr/"
+    "title": "MH갤러리, ‘2026 서울아트쇼’ 참가…13인 작가가 펼치는 전통과 현대의 조형세계 - 아트코리아방송",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHbjU3TTdJMGp6Nzh2amRJeTE4RlNZVVNNRGFlTkhBR2ZxMkJPeXhCa1JYQ2QwNkNqMVVrRGU4SWF4TTFCQUZpaE5tUjZPTUVDM0RkT1p4QmctUFdpOG9Bc3Z3NkZJWmx5X0tvYWdR?oc=5",
+    "source": "아트코리아방송"
    },
    {
-    "title": "한벽원미술관, 한국화가 고찬규 '불면-도시의 잔상' - 뉴시스",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QdVhxOGFpLXd4ZnVmN2ZGeFZXMUtPdWtNeTNkempfWDBBZHdDa1BjVnlzTDNVNW5HbC1LZnhKeTBmTWtRVG5FcVNWeFRyRjdzREkzRkNUUmMtNlByQVh3aNIBeEFVX3lxTE9qZXZYLXdqWFd3MzkwZHhXckh1YkFlSEROZEVwNTN4bnd3VUFvWjI2RVo4cmNXRGF4TlhXYVVSWlJZd083MkxNV1lHb2JCaXphZF94SDB1YnprcHJ6blZYR3k2MTYyOVVZZHZlblptcGZ5TTZGN2JqTw?oc=5",
-    "source": "뉴시스"
+    "title": "BNK경남은행갤러리, 배상희 개인전 ′인연 이야기′ 개최 - 울산종합일보",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93bk5uOVhqTFVmNUFrOVE3TS0waVByMFBIYTVOcG1CVTVxdEtxd0JEWnpHcWJxd0NLMGN6ak5UUmZhV0E0QjlIUWVlbEtoY29FbTRoM214Z3hzcFVkVXpRcXROZUQtX2t1aE1SdFdR?oc=5",
+    "source": "울산종합일보"
    },
    {
-    "title": "“전시·체험·교육 하나로” 경남도립미술관 남부전시관, 2027년 개관 목표 - 문화매거진",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jdXVkREVLTVMtNmtIV0xiM1BTWDhlUnJ0cjZsSnJRWFdCZk1nLVV0alRGUVlUWldzakxhbzM1T3RJaG9iZExIQlRKSmlqZDhsdHpxLVBLVUxEckhhRU5OOHZ5elJVcjlqLUpXVnFPeDdlTlXSAXdBVV95cUxQZUZGZ0FkY3ZkSDMzbEpwSFNjclI3TDBKQTJ2VWFfcHFXZXg2SkdMb2JFdlFDNzV6RkxjVUtkMHdQSWRxT3k4XzcyajM2NTFSODdWNjZNaHRJakNHQnlFUTVBMEd1b1pkZGRxdHN0N2FpZnIyQlIxYw?oc=5",
-    "source": "문화매거진"
+    "title": "당림미술관, 이종무 화백 회고전 ‘오래 그린 세계’ 내년 3월까지 연장 - 뉴스코리아",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HblVYclV5S0tfc3ZmRHdOUTBWY2s0ZGpKZkJGT3pyejFtc29OajVmWE9RVko2dFhBaEdxb0VVQWZUbW1VbWN0ZGktdkwxRkV4U2RlNERybGJGRTU4U25Wdm55MkpQUHNhUDQxUlZR?oc=5",
+    "source": "뉴스코리아"
    }
   ],
   "영화·공연": [
    {
-    "title": "실사 영화 '젤다의 전설', 내년 4월 개봉…첫 예고편 공개 - 뉴스핌",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pNkhZNVV5RndHNTU3aGxWVWtLSmdZaTRxVkRCRlhURmlURVlVWHd4enR4NXRiQTVKTDFUMG9hWkh4V1NvUjhzY1I3R1Z3a3VvUXBLWkF3QWQtUFh1?oc=5",
-    "source": "뉴스핌"
+    "title": "정종민의 CGV, 독립·예술영화 320여편 개봉…1인 관람객 80% 넘어 - 팍스경제TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91MEtqUVRHekhKMFY3aS1mWlNKa1daeVliZF9IdlhBSnRPRDRRcXNtclk1TUFIWEx2Z3FvOTJ2X2F0aXg4bUkxc0pqWU96RDJNRHI0WGhVVlBtYVlRZTFsWUlRVEJCRVE?oc=5",
+    "source": "팍스경제TV"
    },
    {
-    "title": "실사 영화 ‘젤다의 전설’, 내년 4월 28일 韓 개봉… 美보다 이틀 빨라 - IT조선",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50bDdYOWI4bTZfYklEdzBjZkNqamdfS0o0eWFSQTVtMW01MFVTeDJFUUhRNU94Y3ExenZGYjRSYXltYVVkWjZHVlE1aEJ2LUE1QzQtNkNITXNNd1FYVXdQeTlTLXJ3ZlJraVVxNFVGaljSAXRBVV95cUxNazVhUUktWDZzSU1oQVRmX1VUNTJtb0Y1VnRTQTVMY1NuS0FMMXVOdEVRVW5IVFl3QnVBZXB0TXNnbVV6RGM3dDN3OHhVZ3c5SVBZVHBSYktMd1hPMXVOWkFFOUJacEoyS2RwQ2hIMl9hS0VlSA?oc=5",
-    "source": "IT조선"
+    "title": "'어벤져스' 개봉에 둠스데이 코인 1792개...정식 발행은 0 - 디지털애셋",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBabk1tVDVyX1hZVmotM2dWMnk2RExvOGFlcHlwQ01WZ0FkN2VJcE1vZVkxMzdlM2pZejVPdDc4em1GT1hiM0M3d0pXRWxOYkVlN3hhTmxpNGpCaTBpUGRoZkJtUHhRalFzNnN2N0hzdkFpQQ?oc=5",
+    "source": "디지털애셋"
    },
    {
-    "title": "'젤다의 전설' 실사 영화, 내년 4월28일 국내 개봉 - 연합뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96Rkt0MS1SeXJDRnl0b2c3R1VueURENWQxSjVuaTdwMWZzZVBKZW1MMTlBdUFzUEQ5RldfNnd2dDZVZEJzUXdTUUxwcUc5T2lROHBtRGdWMzVFaEnSAWBBVV95cUxPbFJfcjdzdW91YlctNnNqdjBqNVFCVU9JRjdmMzE3NzlmaHNveUlTbzhmc01XazFLcGltNHRUa2djM1BiNVVwRVZrLXIyMUMyVkx5QjR4aGhEZmhGdUdYTWU?oc=5",
-    "source": "연합뉴스"
+    "title": "CGV 아트하우스, 올해 독립·예술영화 320여 편 개봉 - 문화저널21",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9relc1TWVLREZHWnlTemF1X19MbU1RUGFDd245QmxwMFhpVzYyWkQ0alNsWTdBTG1xU3lMeC1oRFl4aENuT2NpNjh0VXJjT3hWUVlxdkRxMTBwcXBOeWFyNFdzOHp3Smc?oc=5",
+    "source": "문화저널21"
    },
    {
-    "title": "넷마블 ‘마블 퓨처파이트’, 영화 ‘어벤져스: 둠스데이’ 세계관 담는다 - 인사이트코리아",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMdG1GbjNxX2FocFZ6UGo0SS03akRKc2hlRVYtUjZsVFRVRVZBNE5QWGdZdGk5dEtleEJ5a2Z2bk0tcDZRTGNGR2VOS0xzS3FqdlJQX3J5UThnbm5RSDUyRzZLbXNDY3ZnMGJ3dkxxMzBpUVXSAXdBVV95cUxOMFU2ZmVZUFdLS294Y0haNWhyQ3pNek1KdjRRTWlGa1Vlc2tzNWJRdG5fUW01WUVJdWhYNTB6SVlIc25YVGw3MUI0a2szNlptYU1JYkRxbXB6N0VZOVVLd0R3b3hLRGJtZ0llNXN2MXRBNWl2V2VGdw?oc=5",
-    "source": "인사이트코리아"
+    "title": "'실조찬', 12월 30일 개봉…한국 영화 예매율 1위 - 톱스타뉴스",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Ed2xRbEhfM3g2cGxvOXNxVHhIZEcwQ2lvYVNFczRkS25rNDJTYXN1TllMdTRWRFNQMGxqLXN6STB5SEgwNjVYUE03R0lTcVhuSjVhaXJYakczRVhidHBxUmlGUkJQdEQxRGQ0c2VraUFtZw?oc=5",
+    "source": "톱스타뉴스"
    },
    {
-    "title": "‘지우러 가는 길’, 오늘(23일) 개봉…“드디어 찾았다, 올해의 성장영화” - 스포츠동아",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1bklRSlRIYlBWSnJiNllqQW1pcWV3SVhFa3dxQmd2WFhtd3NnTW9OMU1LdlN3QWxibUk4YktnWndtZEkzc0xVQ1pmZ085ZGsxS1ZSdW5jVnI2QlpHOHRqUHp5OTY2Ry1MY1hZaE9R?oc=5",
-    "source": "스포츠동아"
+    "title": "오리건 배경 영화 '와일드우드' 1월 한국 개봉 - 트래블데일리",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5INWpkaVZ2V0ZraVlOUFVkTXJVNDJnZXdkUDVyWXlYdEhXRTdiN2hrMGp2YzFDX05KRGdlSUFrd0hraEVIeC11MkhMc3FnT0JqVDBtdS1YMkhhaUt1M19qaVZnWjdrSlpYSnA0X3lfZkY?oc=5",
+    "source": "트래블데일리"
    },
    {
-    "title": "닌텐도, 영화 ‘젤다의 전설’ 예고편 첫 공개…내년 4월 개봉 - 뷰어스",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWZ3BqWUI2a0FLb1JmOTRqMVJLUmNnU05ZbDBFSmVQZmRjTHpacjRBaDY2QVJ0eFQtU0FsRURreDFmZU1vOVhoVnk1aFA3R2lWRHBxSXlQaGE?oc=5",
-    "source": "뷰어스"
+    "title": "CGV 아트하우스, 올해 독립·예술영화 320여편 개봉…‘호루몽’·‘어떻게 해야 했을까’ 최다 관객 - 싱글리스트",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zeXBnTDJSdG1KMGlKSVlhU1ZvMmU2V0pOSXk2c3FNQncxaXQ4dzZpTVpRS0t0VmQtNFg3Y05XYWlHVzg3eG0tRWRWdVBiXzZaSm12TnVjN1dNSXZCRGJFVlpCUFBNZw?oc=5",
+    "source": "싱글리스트"
    },
    {
-    "title": "넷마블 '마블 퓨처파이트', 어벤져스: 둠스데이 콘텐츠 추가 - 뉴시스",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tQjV4QmUyVkg5UFUyRkMwTUtnYngxeGlsZWo0MUdralNNVk5QX2NTWmFUcHZVckxNN2ppeklMcFQtUEFkR01VRmJGRFJQS0wzVEdYT09feUV5cFlETmN1UNIBeEFVX3lxTFBYR2lvdE1Qa1Q4YWFhdlFHRmpBOUdRTGEtT3FqODU1QkNHWnhWS3J6bTc1U3prMl9TNWpwcDdaNEI3cEstbDlDQUppSmY3ZG5xcHBYSzczaEZwanF6RmlIU0I0elRrVjVSMWdSXzFZQjAyY0gteFJ4Sw?oc=5",
-    "source": "뉴시스"
+    "title": "[사진]문지인 '출산에 영화 개봉까지' - Chosunbiz",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONS1jVFA3cDhXQTVmVmRzbjY3MjBPY1dsRWlhMWVoTTQzbTVWZ2hvX2YwbFFLUmZoQ3hiUlBlRmFoaEtqSjg0NndrVTFEeklhdkR4cld3aldDTzBUci1BemhaN1VmbWRoQ0RibllyMFdyM1dnQ2ZMdWJ2dzhsS1RjcjVzT0tQYUs4RVJCeUJPZXc1eVVTeGREcDAyNNIBrwFBVV95cUxOU2UxU0hpc1JGakdNdDdDN2pXanJNcTY3MTFvZDlCMV9nRDNzR2l2Sjh0STl2cURGLXFxNjFLU2xxUlpTR3JScGxmeVhDSnZUYm1TNlMtN1pmeDNiMGNLQi1TNEctWk5IekpieGxEbDU0d1poNm9UNjd0UVJ4bHRtcHhxdG5Jd1RaR3VlRGtFUFlUdE9SRE9JalhuZTJyZVZtbFlZSEt4V3FGd05LMmJ3?oc=5",
+    "source": "Chosunbiz"
    },
    {
-    "title": "개봉 후 줄곧 1위…‘어벤져스: 둠스데이’ 일주일 만에 311만 [IS차트] - 일간스포츠",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9scGdMYUVsY1NSdEowYXBMa09mQU5kSkdrMVhJN1RYaU5sVDBrYU1qRjlBWUdJTmxGOV8tMnNuTHBuZnE5cjZfa2FubW1KWHVicnluNnYya2hxcEk?oc=5",
-    "source": "일간스포츠"
+    "title": "‘어벤져스: 둠스데이’ 개봉 7일 만에 300만 돌파 - 매일경제",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40QmJTdllMOTdSUURxMEdSUGF4QnlfZ1BaTlBiUUlZZ3lnMi1RZzhNbTBWZEJaQUxyZ1ppQ3RkZi1DZFlJZy1WVDlZMEFBR3ltTTZB?oc=5",
+    "source": "매일경제"
    }
   ],
-  "문화 이슈": [
-   {
-    "title": "적수 없는 화제성 1위… '굿파트너2', 후반부 놓치면 아쉬운 관전 포인트 3 - m.ctnews.kr",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE02SEttMVZtcmVTYlZlUFI1YnMwNE9FTWc3Y3FReURTc3hJVG5rNVg1eWtlMV9iUUtaRVBLS240YkIyc0JrRXNKMkxRR0NDNm5j?oc=5",
-    "source": "m.ctnews.kr"
-   },
-   {
-    "title": "김태연, 밝은 미소로 전한 성탄 메시지…SNS 속 일상도 화제 - 전남일보|진일보",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4SzlRaE9WWl80MUtxaTdWSzRpZGZyVTZMRWtzLWRpLWQ1eGtWaElHenlxRUJBUzRVOHlpUC11MEdva0c1VmNzemE5Vkd0N2tqLTFuc0FuMGctNnF4bTFLcnNYalJmcEVsVzFNaXJQcw?oc=5",
-    "source": "전남일보|진일보"
-   },
-   {
-    "title": "영원한 따거' 홍금보, 아내 고려홍·가족과 호주 식당서 포착… 건강한 근황 화제ㅣHong Kong Martial Arts Legend Sammo Hung Spotted Dining with Wife Joyce Godenzi and Family in Australia - 글로벌휴먼타임즈",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE54QWxxNnZjVXZVNjdwYUVhaXpHRDdrRmJ5Z3Rvd3Y1Z2pFcjc3ZGFHUFNtd0tWcWdzb1JUMmE2Z1J6RFFrV29hb2lmUmhnS1N2cHh6U3U2c1c1Y1h5YkNjenZHWGpUQUFhZ3VZXzBLTzZBUQ?oc=5",
-    "source": "글로벌휴먼타임즈"
-   },
-   {
-    "title": "광진구, 초등학교 입학·적응 돕는 ‘똑똑한 학교생활 도감’ 특강 - 디지털광진",
-    "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFAzNHVkU3FHNDAyNUxMTmhGb1RZelE3a09OLTExZE9aNTA5Wk5CTnRaV1pNTS1OYzJ6ZENSR2hFN01KdFU?oc=5",
-    "source": "디지털광진"
-   },
-   {
-    "title": "저절로 연주하는 AI 피아노와 발레의 만남 강렬...글리치루드 융합예술공연 ‘라인’ 화제 - 클래식비즈",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FdzJDdG01cFZ6TzBZWTh6aWswQ2tVVWFCejdFTGt0UmRLbXdHYm5Gd2RPMmZBLXdTMXVoMnRKNDJKUTFlOGVKQWdqQVBXWExtRFhmRQ?oc=5",
-    "source": "클래식비즈"
-   },
-   {
-    "title": "AI로 되살아난 한국 거장들의 파리…국립현대미술관 '파리(巴里)의 이방인' 연계 영상 화제 - OMATE 시니어",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54dDFhY1d6OFB0S2RNWTJ3U29YNGgxUV81REZaRG8tY3Y1cHl1UnphLThuMXdnNWxjcW82aVZuSGs1VG1mMkdRTENLVzc1RHRaYmxQNXFzVVpnXzRCRGJ4TkpDbFE?oc=5",
-    "source": "OMATE 시니어"
-   },
-   {
-    "title": "김구라, 화제의 '그리 결혼설'에 직접 입 열었다! 아들 결혼에 대한 솔직 심경 공개! - 인천타임스",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01SnJMQVVsT3pzdHg3d0ZVUFpqZ0JFRl9mdHhsYUczM1FyVGpOY0ZpR21NemRJcUprRTBGMlQzRzc0d21yOHROcmhjcXZ3UC1xRHctaHpR?oc=5",
-    "source": "인천타임스"
-   },
-   {
-    "title": "\"안전한 성탄절·연말연시 책임진다\"… 천안서북소방서, 특별경계근무 돌입 - m.ctnews.kr",
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WcG1LTEVFbjFOVDFLQ044TzhFTFpDVTMtSnE4S3YteWN6N01FbzB1NG5abFRjdE01cjFZSWkyR1J1eWs3bWlaeW9QdHFBY0U?oc=5",
-    "source": "m.ctnews.kr"
-   }
-  ]
+  "문화 이슈": []
  },
  "briefs": {
   "음악": "",
